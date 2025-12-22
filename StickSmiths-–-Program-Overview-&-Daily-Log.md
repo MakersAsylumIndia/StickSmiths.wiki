@@ -1,6 +1,6 @@
 # Makers Asylum Winter Program 2025
 
-### Project Summary
+## Project Summary
 
 This project focuses on building a Smart Walking Stick for the Visually Impaired, designed to assist users in navigating their surroundings more safely and independently. The walking stick will be built using a PVC pipe structure and will integrate distance sensors for obstacle detection, vibration motors and a buzzer for feedback, an ESP32 microcontroller for processing and control, and a lithium-ion battery with onboard charging for portability. The goal is to create a reliable, intuitive, and affordable assistive device through iterative prototyping and hands-on learning during the Makers Asylum Winter Program.
 
