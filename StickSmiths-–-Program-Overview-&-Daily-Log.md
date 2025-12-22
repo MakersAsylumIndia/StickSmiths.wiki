@@ -13,3 +13,16 @@ An ice breaker session followed, allowing participants to interact with one anot
 Later in the day, we spent time discussing and refining the core idea behind our project. The concept of a smart walking stick for the visually impaired was explored in detail, with early conversations around functionality, user feedback mechanisms, and overall system design. We discussed the use of distance sensors to detect obstacles, methods of communicating information to the user through vibration and sound, and the role of the ESP32 as the main controller. Considerations around power management, charging, and the physical form factor using PVC pipes were also introduced.
 
 The day concluded with a hands-on introduction to basic hand tools, soldering equipment, and the general workflow for working in the lab. We were also introduced to GitHub as a tool for version control and documentation, with an emphasis on maintaining a daily log through the project wiki. This laid the foundation for structured documentation and reproducible work as the project progresses.
+
+
+## Day 2 – Digital Fabrication, Tool Orientation & Exploration
+
+### December 22, 2025 | Makers Asylum, Goa
+
+The day began with a morning briefing and a daily challenge, which introduced the focus areas for the day and set expectations around learning outcomes. This session helped frame the importance of digital fabrication tools in rapid prototyping and how they would be used throughout the program.
+
+Following this, we attended a detailed briefing on digital fabrication equipment, including 3D printers, laser cutters, and various power tools. The session covered safety protocols, machine capabilities, material considerations, and best practices for operating the equipment within the makerspace. This provided a solid theoretical understanding before moving into hands-on use.
+
+A significant portion of the day was spent working with digital fabrication tools. We explored the workflow of 3D printing and laser cutting, gaining familiarity with machine setup, job preparation, and execution. This hands-on exposure helped us better understand the possibilities and limitations of different fabrication methods, which will inform future design decisions for our project.
+
+The day concluded with time dedicated to updating our GitHub repository and documentation. Emphasis was placed on maintaining clear records of progress and learnings through the wiki and version control system. Alongside documentation, we also spent some time working on our team project, discussing ideas and making early progress toward the smart walking stick build.
