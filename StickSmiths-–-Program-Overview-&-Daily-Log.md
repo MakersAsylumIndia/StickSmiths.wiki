@@ -42,4 +42,4 @@ In parallel with the electronics work, we finalized the CAD design for the physi
 
 The day concluded with a brief GitHub update, documenting the progress made, challenges encountered, and current project status. Overall, Day 3 marked a significant step forward, transitioning the project from planning and exploration into active prototyping and fabrication readiness.
 
-![day3](https://github.com/user-attachments/assets/2fcc35d2-9b79-4e60-8280-5fdafe796294)
+<img width="3024" height="4032" alt="day_3" src="https://github.com/user-attachments/assets/8cf0e438-1562-4ec6-80ad-1312f424434e" />
