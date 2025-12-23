@@ -28,3 +28,18 @@ Following this, we attended a detailed briefing on digital fabrication equipment
 A significant portion of the day was spent working with digital fabrication tools. We explored the workflow of 3D printing and laser cutting, gaining familiarity with machine setup, job preparation, and execution. This hands-on exposure helped us better understand the possibilities and limitations of different fabrication methods, which will inform future design decisions for our project.
 
 The day concluded with time dedicated to updating our GitHub repository and documentation. Emphasis was placed on maintaining clear records of progress and learnings through the wiki and version control system. Alongside documentation, we also spent some time working on our team project, discussing ideas and making early progress toward the smart walking stick build.
+
+
+## Day 3 – Prototyping, Electronics Integration & Design Finalization
+
+### December 23, 2025 | Makers Asylum, Goa
+
+The third day of the program was largely dedicated to hands-on project work, with extended time allocated for prototyping and experimentation. After a short morning briefing and daily challenge, the focus shifted almost entirely toward developing and testing the core components of the smart walking stick.
+
+A major portion of the day was spent working on electronics integration. We connected the ESP32 to the ultrasonic distance sensors and began testing obstacle detection. While basic communication between the components was established, we encountered issues with inconsistent and inaccurate distance readings. This led to discussions around possible causes such as sensor placement, timing, noise, and code-level handling, giving us valuable insight into real-world hardware challenges.
+
+In parallel with the electronics work, we finalized the CAD design for the physical components of the walking stick. The design process involved ensuring compatibility with the selected electronics, maintaining a compact form factor, and keeping the structure suitable for fabrication. By the end of the day, the CAD files were completed and prepared to be sent for 3D printing.
+
+The day concluded with a brief GitHub update, documenting the progress made, challenges encountered, and current project status. Overall, Day 3 marked a significant step forward, transitioning the project from planning and exploration into active prototyping and fabrication readiness.
+
+![day3](https://github.com/user-attachments/assets/2fcc35d2-9b79-4e60-8280-5fdafe796294)
