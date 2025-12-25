@@ -43,3 +43,18 @@ In parallel with the electronics work, we finalized the CAD design for the physi
 The day concluded with a brief GitHub update, documenting the progress made, challenges encountered, and current project status. Overall, Day 3 marked a significant step forward, transitioning the project from planning and exploration into active prototyping and fabrication readiness.
 
 <img width="378" height="504" alt="day_3" src="https://github.com/user-attachments/assets/8cf0e438-1562-4ec6-80ad-1312f424434e" />
+
+
+## Day 4 – Hardware Iteration, Debugging & Functional Improvements
+
+### December 24, 2025 | Makers Asylum, Goa
+
+The fourth day was largely dedicated to focused project work, allowing us to continue building and refining the smart walking stick through hands-on iteration. With more uninterrupted time available, the emphasis was on improving both the physical and electronic aspects of the prototype.
+
+One of the key tasks completed during the day was 3D printing the enclosure for the electronic components. The printed box was designed to house the ESP32, sensors, and power-related components in a compact and organized manner. This helped move the project closer to a more integrated and wearable form factor.
+
+We also revisited the ultrasonic sensor setup and addressed the detection issues encountered previously. By refining the wiring, placement, and code logic, we were able to significantly improve the accuracy and reliability of distance measurements. This step was critical in ensuring dependable obstacle detection for the user.
+
+In addition to resolving the sensor issues, we integrated a buzzer into the system as an additional feedback mechanism. The buzzer was successfully triggered based on distance thresholds, complementing the vibration-based alerts and enhancing overall user feedback.
+
+The day concluded with a working prototype that demonstrated improved sensing accuracy, structured component housing, and expanded feedback capabilities, marking a solid milestone in the development of the project.
