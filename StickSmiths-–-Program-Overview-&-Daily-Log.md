@@ -58,3 +58,16 @@ We also revisited the ultrasonic sensor setup and addressed the detection issues
 In addition to resolving the sensor issues, we integrated a buzzer into the system as an additional feedback mechanism. The buzzer was successfully triggered based on distance thresholds, complementing the vibration-based alerts and enhancing overall user feedback.
 
 The day concluded with a working prototype that demonstrated improved sensing accuracy, structured component housing, and expanded feedback capabilities, marking a solid milestone in the development of the project.
+
+
+## Day 5 – Assembly, Integration Challenges & Refinement
+
+### December 25, 2025 | Makers Asylum, Goa
+
+The fifth day continued with focused work on the project, primarily centered around assembling and refining the existing prototype. With the 3D printed enclosure ready, we began integrating the electronic components into the printed box and mounting them as intended within the design.
+
+During assembly, we identified an issue with the 3D printed enclosure, where one face of the box had been printed inaccurately due to measurement errors in the CAD model. This affected the overall fit and alignment of the components. As a result, we decided to revisit and rework the CAD design to correct the dimensions before proceeding with a revised print.
+
+Alongside the mechanical adjustments, we also spent time refining the electronics and software. Existing issues in the wiring and code were addressed through incremental changes, helping improve system stability and behavior. These revisions allowed for cleaner wiring, more reliable sensor readings, and better coordination between the ESP32, sensors, and feedback components.
+
+By the end of the day, the project had benefited from both physical and logical refinements, reinforcing the importance of iterative design and testing in developing a functional and robust prototype.
