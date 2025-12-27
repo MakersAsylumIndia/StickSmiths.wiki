@@ -71,3 +71,18 @@ During assembly, we identified an issue with the 3D printed enclosure, where one
 Alongside the mechanical adjustments, we also spent time refining the electronics and software. Existing issues in the wiring and code were addressed through incremental changes, helping improve system stability and behavior. These revisions allowed for cleaner wiring, more reliable sensor readings, and better coordination between the ESP32, sensors, and feedback components.
 
 By the end of the day, the project had benefited from both physical and logical refinements, reinforcing the importance of iterative design and testing in developing a functional and robust prototype.
+
+
+## Day 6 – Pitch Preparation, User Definition & Design Iteration
+
+### December 26, 2025 | Makers Asylum, Goa
+
+The sixth day shifted focus slightly from hands-on prototyping to preparing for the upcoming project presentation scheduled for Day 8. We were introduced to the process of creating a clear and effective product pitch, with emphasis on communicating the core idea, identifying the target audience, and clearly defining the problem being solved.
+
+A significant part of the day was spent discussing and refining our understanding of who the product is meant for and what specific challenges it addresses. This helped us articulate the value of the smart walking stick more clearly, especially from a user-centric perspective, and guided how we plan to present the project in a concise and compelling manner.
+
+Alongside pitch preparation, we continued working on the physical design of the product. During testing, we identified an issue with the button used to control the system. The button was not well-maintained and required continuous pressing to keep the device turned off, which is not practical for the user. Since the system needs to fully power down with a single press, this became a usability concern.
+
+To address this, we began exploring design solutions by working on a 3D-printed component or button holder that could better support a stable and user-friendly power control mechanism. Initial CAD exploration was started to rework this part, with the goal of improving reliability and ease of use without compromising the overall form factor.
+
+By the end of the day, progress had been made both in shaping the project narrative for the final pitch and in identifying and addressing a key usability issue in the hardware design.
